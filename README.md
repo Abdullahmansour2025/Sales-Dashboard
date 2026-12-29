@@ -1,5 +1,7 @@
 # Sales Dashboard
 
+![Sales Dashboard](Capture1.PNG)
+
 ## Overview
 This project contains an interactive **Sales Dashboard** built using Microsoft Excel. The dashboard provides a visual representation of sales performance across various dimensions such as category, region, and time.
 
@@ -12,7 +14,7 @@ This project contains an interactive **Sales Dashboard** built using Microsoft E
 - **Historical Trends:** Sales and quantity trends over time.
 
 ## How to Use
-1. Open the `Sales_Dashboard.xlsx` file in Microsoft Excel.
+1. Open the `sales.xlsx` file in Microsoft Excel.
 2. Navigate to the **Dashboard** sheet.
 3. Use the interactive filters to explore different sales insights.
 
